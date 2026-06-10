@@ -1,0 +1,15 @@
+*.out
+*.o
+*.log
+*.out.*
+*.dat
+*.csv
+*.d
+*.d.*
+*.lp
+*.png
+*.exe
+*.out
+benchmark*.txt
+*.stderr
+*.stdout
